@@ -59,8 +59,8 @@
 		"test": "npm run lint && npm run types && npm run unit && npm run build"
 	},
 	"devDependencies": {
-		"@types/node": "^26.6.6",
-		"@vitest/coverage-v8": "^5.1.1",
+		"@types/node": "^26.6.11",
+		"@vitest/coverage-v8": "^5.1.2",
 		"imgix-url-params": "^11.36.0",
 		"oxfmt": "^0.80.0",
 		"oxlint": "^1.95.0",
@@ -69,7 +69,7 @@
 		"tsdown": "^0.23.7",
 		"tsx": "^4.23.15",
 		"typescript": "^7.0.2",
-		"vitest": "^5.1.1"
+		"vitest": "^5.1.2"
 	},
 	"engines": {
 		"node": ">=20"
